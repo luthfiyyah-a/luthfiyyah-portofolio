@@ -191,3 +191,17 @@ h2 {
     .nav-link:hover, .nav-link.is-active { color: var(--ink); }
     .nav-link:hover .nav-rule, .nav-link.is-active .nav-rule { width: 4rem; }
 }
+
+/* ---------- Projects ---------- */
+.project .entry-title { font-size: 1.125rem; }
+.project-role { margin-top: 0.6rem; color: var(--muted); }
+.project-role strong { color: var(--ink); font-weight: 600; }
+.project-stack { margin-top: 0.85rem; }
+.project-stack .skill-tag { font-size: 0.8125rem; padding: 0.15rem 0.7rem; }
+.project-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.project-link {
+    display: inline-block; margin-top: 0.85rem; padding: 0.35rem 0;
+    color: var(--accent); font-weight: 600; font-size: 0.9rem;
+    text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+}
+.project-link:hover { text-decoration-thickness: 2px; }

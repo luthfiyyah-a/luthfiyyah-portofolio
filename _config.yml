@@ -11,16 +11,18 @@ url: "https://luthfiyyah-a.github.io"
 
 author:
   name: "Luthfiyyah Hanifah Amari"
-  tagline: "Software Engineer | Backend Focus | 1 Year of Experience"
+  tagline: "Backend Software Engineer | Java, Spring Boot, AWS"
   location: "Jakarta, Indonesia"
   email: "luthfiyyah.hanifah23@gmail.com"
   # Foto profil (opsional): isi path relatif repo, mis. assets/img/photo.jpg. Kosong = monogram "LH".
   photo: "assets/img/photo.jpg"
   linkedin: "https://www.linkedin.com/in/luthfiyyah-hanifah-amari"
+  github: "https://github.com/luthfiyyah-a"
   about: >-
-    Recent graduate from Informatika ITS with strong interest in backend engineering, algorithms, and computing education.
-    Currently at XLSmart/Axiata Digital Labs focusing on scalable systems and CI/CD optimization. Previously interned at Traveloka
-    on refund and payment systems. Passionate about reliable software engineering, mentoring, and K-12 computing education.
+    Backend software engineer with nearly 2 years of production experience building Java and Spring Boot
+    services on AWS for high-traffic consumer products in travel and telecom. Currently a Software Engineer
+    at XLSmart (Axiata Digital Labs); previously interned at Traveloka on refund and payment systems.
+    I care about reliability, clear APIs, and fast CI/CD, and I enjoy mentoring and computing education.
 
 # Pertahankan tanda kutip lurus di teks yang diproses markdownify (isi tidak berubah).
 kramdown:
