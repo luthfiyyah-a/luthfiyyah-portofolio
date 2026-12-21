@@ -11,6 +11,7 @@
         <nav class="nav" aria-label="Sections">
             <a class="nav-link" href="#about"><span class="nav-rule" aria-hidden="true"></span><span class="nav-label">About</span></a>
             <a class="nav-link" href="#experience"><span class="nav-rule" aria-hidden="true"></span><span class="nav-label">Experience</span></a>
+            <a class="nav-link" href="#projects"><span class="nav-rule" aria-hidden="true"></span><span class="nav-label">Projects</span></a>
             <a class="nav-link" href="#education"><span class="nav-rule" aria-hidden="true"></span><span class="nav-label">Education</span></a>
             <a class="nav-link" href="#skills"><span class="nav-rule" aria-hidden="true"></span><span class="nav-label">Skills</span></a>
         </nav>
@@ -19,5 +20,6 @@
         <li>{{ a.location }}</li>
         <li><a href="mailto:{{ a.email }}">{{ a.email }}</a></li>
         <li><a href="{{ a.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        {% if a.github %}<li><a href="{{ a.github }}" target="_blank" rel="noopener noreferrer">GitHub</a></li>{% endif %}
     </ul>
 </header>

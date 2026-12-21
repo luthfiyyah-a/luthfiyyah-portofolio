@@ -1,0 +1,26 @@
+{% comment %}
+  Satu kartu proyek. Dipanggil: include project-card.html project=project
+  Field opsional (period, role, links) tidak tampil kalau kosong.
+{% endcomment %}
+{% assign p = include.project %}
+<article class="entry project">
+    <div class="entry-date">{{ p.period }}</div>
+    <div class="entry-body">
+        <h3 class="entry-title">{{ p.title }}</h3>
+        {% if p.context %}<div class="entry-subtitle">{{ p.context }}</div>{% endif %}
+        <p class="entry-description">{{ p.summary }}</p>
+        {% if p.role %}<p class="project-role"><strong>{{ p.role_label | default: "My part" }}:</strong> {{ p.role }}</p>{% endif %}
+        {% if p.stack %}
+        <div class="skill-tags project-stack">
+            {% for tech in p.stack %}<span class="skill-tag">{{ tech }}</span>
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% if p.links %}
+        <div class="project-links">
+            {% for l in p.links %}<a class="project-link" href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ l.label }} <span aria-hidden="true">↗</span></a>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</article>

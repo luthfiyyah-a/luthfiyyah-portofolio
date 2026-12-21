@@ -1,0 +1,81 @@
+# Proyek pilihan, yang paling relevan di atas.
+# Tambah proyek baru = salin satu blok "- title: ..." lalu isi.
+# Field opsional: period, role, links (daftar label + url). Hapus kalau tidak ada.
+- title: Infotech Jakarta
+  context: Personal project, built with AI-assisted coding, running in production
+  period: "2026"
+  stack: [Python, Pillow, Instagram Graph API, Cloudflare R2, Cloudflare Pages, pytest, GitHub Actions]
+  summary: >-
+    Automated pipeline that collects upcoming tech events in Jakarta from 7 sources, normalizes them into
+    one schema, removes duplicates, renders Instagram Story and carousel cards, and publishes them to the
+    @infotech_jakarta account, a website, and a free JSON/iCal API. A scheduler on my VPS runs it twice a
+    day with no manual steps, and there is no AI in the production path.
+  role_label: Engineering highlights
+  role: >-
+    Stable public event IDs, per-channel send history so no event is posted twice, API contract tests,
+    and a rate-limited public form for event suggestions. Over 800 automated tests run in CI.
+  links:
+    - label: Live site
+      url: https://infotech-jakarta.pages.dev
+    - label: Instagram
+      url: https://www.instagram.com/infotech_jakarta/
+    - label: Open data API
+      url: https://infotech-jakarta.pages.dev/v1/
+
+- title: Clarity Refund Info
+  context: Traveloka, Software Engineer Intern
+  stack: [Java, Spring Boot]
+  summary: >-
+    Kept the refund policy timeline visible after the refund deadline passed, so customers could see
+    that a ticket was refundable before and understand why it no longer is.
+  role: >-
+    Built the backend changes behind the new app display: adjusted nested display data, added a new
+    response attribute that stays backward compatible with older app versions, wrote the design document,
+    and joined technical discussions on performance and edge cases.
+
+- title: Pusat Undangan Online
+  context: Own business, built with AI-assisted coding, running in production
+  stack: [Python, Flask, VPS]
+  summary: >-
+    Self-service platform for digital wedding invitations. Couples sign up for free, fill in their data,
+    and try any of 77+ themes with their own details before paying. Each guest gets a personal link with
+    their name, and the invitation includes RSVP with an attendance list, a photo gallery, music, a
+    countdown, and a digital gift section. Edits show up on links that were already sent. I run the
+    service on my own VPS.
+  links:
+    - label: Live site
+      url: https://pusatundangan.online
+
+- title: Go Link
+  context: University project, ITS, team of two · registered software copyright (HKI No. EC002024218696)
+  period: "2023"
+  stack: [Kotlin, Android, TensorFlow Lite, Firebase]
+  summary: >-
+    Android app that checks a link with an on-device machine learning model (TensorFlow Lite) and flags
+    likely phishing URLs before the user opens them.
+  links:
+    - label: Source code
+      url: https://github.com/luthfiyyah-a/link-phising-detector_mobile-app
+
+- title: BISINDO Fingerspelling Game
+  context: Computer Vision course project, ITS, team of two
+  period: "2024"
+  stack: [Python, YOLOv10, OpenCV]
+  summary: >-
+    Webcam game for practising Indonesian Sign Language (BISINDO) fingerspelling. The game picks a target
+    word, and a YOLOv10 model detects each signed letter in real time until the word is complete.
+  role: I built most of the game, with AI-assisted coding.
+  links:
+    - label: Source code
+      url: https://github.com/luthfiyyah-a/computer-vision-course
+
+# Nanti, setelah proyek backend publik selesai, taruh di paling atas, contoh:
+# - title: Jakarta Event Discovery
+#   context: Personal project
+#   period: "2026"
+#   stack: [Java, Spring Boot, PostgreSQL, Docker]
+#   summary: >-
+#     ...
+#   links:
+#     - label: Source code
+#       url: https://github.com/luthfiyyah-a/jakarta-event-discovery

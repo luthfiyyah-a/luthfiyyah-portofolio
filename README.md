@@ -7,9 +7,10 @@ Live: https://luthfiyyah-a.github.io/luthfiyyah-portofolio/
 
 | Ubah | File |
 |---|---|
-| Nama, tagline, email, LinkedIn, paragraf "about" | `_config.yml` (bagian `author`) |
+| Nama, tagline, email, LinkedIn, GitHub, paragraf "about" | `_config.yml` (bagian `author`) |
 | Tambah/ubah pengalaman kerja | `_data/experience.yml` |
 | Pendidikan & prestasi | `_data/education.yml` |
+| Proyek pilihan | `_data/projects.yml` |
 | Skill | `_data/skills.yml` |
 | Foto profil (opsional; kosong = monogram "LH") | `photo:` di `_config.yml`, mis. `assets/img/photo.jpg` |
 | Warna, font, jarak | `assets/css/style.css` (variabel di `:root`) |
